@@ -1,6 +1,3 @@
-# API-Security-Research
-Exploring API Security | OWASP API Top 10 | Pentesting | PortSwigger Labs | Security Projects
-
 # 🔐 API Security Research
 
 A hands-on repository dedicated to learning, researching, and practicing API security and penetration testing.
